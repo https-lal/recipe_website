@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Butter Chicken</title>
+  <desc id="desc">Illustration of butter chicken in a bowl with coriander garnish.</desc>
+  <rect width="800" height="600" fill="#f8d794"/>
+  <circle cx="400" cy="300" r="190" fill="#5a3524"/>
+  <ellipse cx="400" cy="320" rx="210" ry="150" fill="#714634"/>
+  <ellipse cx="400" cy="305" rx="175" ry="120" fill="#d96b2b"/>
+  <g fill="#f4bc7d">
+    <circle cx="330" cy="270" r="38"/><circle cx="395" cy="250" r="42"/><circle cx="465" cy="285" r="40"/><circle cx="360" cy="345" r="35"/><circle cx="445" cy="350" r="38"/>
+  </g>
+  <path d="M250 215c30 12 52 18 80 15" stroke="#f8e4c5" stroke-width="16" stroke-linecap="round"/>
+  <g fill="#2c7a58">
+    <circle cx="355" cy="260" r="8"/><circle cx="380" cy="278" r="7"/><circle cx="425" cy="247" r="8"/><circle cx="472" cy="330" r="7"/><circle cx="338" cy="334" r="7"/>
+  </g>
+  <ellipse cx="400" cy="485" rx="235" ry="48" fill="#d8a76c" opacity="0.55"/>
+</svg>

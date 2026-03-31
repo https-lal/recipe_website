@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Masala Dosa</title>
+  <desc id="desc">Illustration of masala dosa served on a plate.</desc>
+  <rect width="800" height="600" fill="#f6d082"/>
+  <ellipse cx="400" cy="430" rx="260" ry="90" fill="#fff8ed"/>
+  <ellipse cx="400" cy="430" rx="225" ry="65" fill="#e7dccd"/>
+  <path d="M250 390c95-130 205-130 300 0-65 28-110 42-150 42s-85-14-150-42z" fill="#c78636"/>
+  <path d="M290 388c70-98 150-98 220 0-46 20-80 28-110 28s-64-8-110-28z" fill="#e6b85c"/>
+  <ellipse cx="400" cy="405" rx="90" ry="22" fill="#d0a148"/>
+  <g fill="#7f9c43">
+    <circle cx="352" cy="405" r="8"/><circle cx="420" cy="396" r="8"/><circle cx="454" cy="410" r="7"/>
+  </g>
+  <circle cx="225" cy="435" r="35" fill="#f2f2f2"/>
+  <circle cx="575" cy="435" r="35" fill="#d36e2d"/>
+</svg>

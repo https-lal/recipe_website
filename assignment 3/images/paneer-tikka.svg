@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Paneer Tikka</title>
+  <desc id="desc">Illustration of paneer tikka skewers with onions and peppers.</desc>
+  <rect width="800" height="600" fill="#f4d06f"/>
+  <ellipse cx="400" cy="460" rx="250" ry="62" fill="#dfb45f"/>
+  <rect x="220" y="160" width="360" height="240" rx="28" fill="#fff4dc"/>
+  <g stroke="#8c5d31" stroke-width="10" stroke-linecap="round">
+    <line x1="285" y1="205" x2="515" y2="370"/><line x1="515" y1="205" x2="285" y2="370"/>
+  </g>
+  <g>
+    <rect x="270" y="190" width="70" height="70" rx="12" fill="#ef8d45"/><rect x="350" y="250" width="70" height="70" rx="12" fill="#f6e4b1"/><rect x="430" y="310" width="70" height="70" rx="12" fill="#cc5d3f"/><rect x="460" y="190" width="70" height="70" rx="12" fill="#73a857"/><rect x="380" y="150" width="70" height="70" rx="12" fill="#f6e4b1"/><rect x="300" y="290" width="70" height="70" rx="12" fill="#73a857"/>
+  </g>
+</svg>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spice Story Kitchen</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="brand" href="index.html">Spice Story Kitchen</a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle">
+      <label class="nav-toggle-label" for="nav-toggle" aria-label="Toggle navigation"><span></span></label>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="#featured">Featured</a>
+        <a href="#categories">Categories</a>
+        <a href="#tips">Kitchen Tips</a>
+      </div>
+    </nav>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Comfort food, bold flavors, simple steps</p>
+        <h1>Cook restaurant-style favorites right from your kitchen.</h1>
+        <p class="hero-text">Explore handpicked recipes with clear ingredients, preparation times, and step-by-step instructions designed for students, beginners, and home cooks.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#featured">Browse Recipes</a>
+          <a class="button secondary" href="#planner">Meal Planner</a>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <div class="search-card" id="planner">
+          <p class="card-kicker">Optional UI Bonus</p>
+          <h2>Quick recipe finder</h2>
+          <form class="search-ui">
+            <label for="search" class="sr-only">Search recipes</label>
+            <input id="search" type="text" placeholder="Search by dish or ingredient">
+            <button type="button">Find</button>
+          </form>
+          <ul class="mini-list">
+            <li>Weeknight dinners</li>
+            <li>Vegetarian mains</li>
+            <li>Sweet endings</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="intro section-shell">
+      <div class="section-heading">
+        <p class="eyebrow">Welcome</p>
+        <h2>A cooking website built to feel warm, organized, and easy to use.</h2>
+      </div>
+      <div class="intro-grid">
+        <article class="info-card">
+          <h3>Carefully structured</h3>
+          <p>Each recipe page includes a dish image, ingredient list, preparation time, difficulty level, and clear cooking instructions.</p>
+        </article>
+        <article class="info-card">
+          <h3>Responsive layout</h3>
+          <p>The layout adapts smoothly from desktop screens to mobile devices, using CSS Grid, Flexbox, and media queries.</p>
+        </article>
+        <article class="info-card">
+          <h3>Submission-ready</h3>
+          <p>All files are organized for a clean ZIP submission and easy GitHub Pages deployment.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="featured section-shell" id="featured">
+      <div class="section-heading inline-heading">
+        <div>
+          <p class="eyebrow">Featured Recipes</p>
+          <h2>Five dishes, five moods, one flavorful collection.</h2>
+        </div>
+        <p class="section-text">Pick a recipe card to view the full page with ingredients, timing, and cooking steps.</p>
+      </div>
+      <div class="recipe-grid">
+        <article class="recipe-card">
+          <img src="images/butter-chicken.svg" alt="Illustration of butter chicken served in a bowl">
+          <div class="recipe-card-body">
+            <span class="tag">Non-Veg</span>
+            <h3>Butter Chicken</h3>
+            <p>Creamy tomato gravy with tender chicken pieces and warm spices.</p>
+            <a href="recipe-butter-chicken.html" class="card-link">View Recipe</a>
+          </div>
+        </article>
+        <article class="recipe-card">
+          <img src="images/paneer-tikka.svg" alt="Illustration of paneer tikka skewers">
+          <div class="recipe-card-body">
+            <span class="tag">Veg</span>
+            <h3>Paneer Tikka</h3>
+            <p>Charred paneer cubes with peppers and a smoky yogurt marinade.</p>
+            <a href="recipe-paneer-tikka.html" class="card-link">View Recipe</a>
+          </div>
+        </article>
+        <article class="recipe-card">
+          <img src="images/veg-biryani.svg" alt="Illustration of vegetable biryani in a serving pot">
+          <div class="recipe-card-body">
+            <span class="tag">Veg</span>
+            <h3>Vegetable Biryani</h3>
+            <p>Layered basmati rice with saffron, mint, and spiced vegetables.</p>
+            <a href="recipe-veg-biryani.html" class="card-link">View Recipe</a>
+          </div>
+        </article>
+        <article class="recipe-card">
+          <img src="images/masala-dosa.svg" alt="Illustration of crispy masala dosa on a plate">
+          <div class="recipe-card-body">
+            <span class="tag">South Indian</span>
+            <h3>Masala Dosa</h3>
+            <p>A crisp dosa folded over a soft and fragrant potato masala.</p>
+            <a href="recipe-masala-dosa.html" class="card-link">View Recipe</a>
+          </div>
+        </article>
+        <article class="recipe-card">
+          <img src="images/mango-kulfi.svg" alt="Illustration of mango kulfi on sticks">
+          <div class="recipe-card-body">
+            <span class="tag">Dessert</span>
+            <h3>Mango Kulfi</h3>
+            <p>Rich, creamy frozen dessert flavored with mango and cardamom.</p>
+            <a href="recipe-mango-kulfi.html" class="card-link">View Recipe</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="categories section-shell" id="categories">
+      <div class="section-heading">
+        <p class="eyebrow">Categories</p>
+        <h2>Browse by what you feel like cooking today.</h2>
+      </div>
+      <div class="category-grid">
+        <article class="category-card accent-one">
+          <h3>Quick Dinner</h3>
+          <p>Butter Chicken and Paneer Tikka are great for satisfying weekday cravings.</p>
+        </article>
+        <article class="category-card accent-two">
+          <h3>Celebration Meals</h3>
+          <p>Vegetable Biryani and Masala Dosa bring festive flavors to the table.</p>
+        </article>
+        <article class="category-card accent-three">
+          <h3>Sweet Finish</h3>
+          <p>Mango Kulfi is chilled, creamy, and ideal after a spicy meal.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="tips section-shell" id="tips">
+      <div class="section-heading">
+        <p class="eyebrow">Kitchen Tips</p>
+        <h2>Small habits that make every recipe easier.</h2>
+      </div>
+      <div class="tips-layout">
+        <div class="tips-copy">
+          <p>Read the full recipe before starting, prep ingredients in advance, and keep heat levels under control. Consistency matters more than speed when cooking flavorful meals.</p>
+          <p>Use fresh herbs at the end, taste before serving, and let rice or gravies rest briefly to deepen flavor and texture.</p>
+        </div>
+        <div class="tips-steps">
+          <div class="step-chip"><span>01</span> Prep ingredients first</div>
+          <div class="step-chip"><span>02</span> Balance spice and salt</div>
+          <div class="step-chip"><span>03</span> Plate with color and garnish</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Created by Anany | Front-End Web Development Assignment 3</p>
+    <p>GitHub Pages ready | HTML + CSS only</p>
+  </footer>
+</body>
+</html>
